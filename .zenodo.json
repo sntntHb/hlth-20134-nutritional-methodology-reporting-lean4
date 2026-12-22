@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20134: Grand Challenges in Nutritional Methodology, Attenuation Bias, and Biomarker Calibration",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20134: Grand Challenges in Nutritional Methodology (Mehta & Allison, Front. Nutrition 2014)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "nutritional-epidemiology",
+    "methodology",
+    "biostatistics",
+    "hlth-20134"
+  ]
+}
