@@ -1,11 +1,11 @@
 {
-  "title": "Pure Lean 4 Formal Resolution of HLTH-20134: Grand Challenges in Nutritional Methodology, Attenuation Bias, and Biomarker Calibration",
-  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20134: Grand Challenges in Nutritional Methodology (Mehta & Allison, Front. Nutrition 2014)",
+  "title": "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20134: Grand Challenges in Nutritional Methodology, Attenuation Bias, and Biomarker Calibration",
+  "description": "<p>This repository provides an elementary Lean 4 ordered-field quantitative accounting template inspired by <strong>HLTH-20134</strong> (Tapan Mehta and David B. Allison, <em>From Measurement to Analysis Reporting: Grand Challenges in Nutritional Methodology</em>, <em>Frontiers in Nutrition</em>, 2014, DOI: 10.3389/fnut.2014.00006), illustrating basic algebraic and monotonicity relationships applied to terminology from <strong>Grand Challenges in Nutritional Methodology, Attenuation Bias, and Biomarker Calibration</strong>. Scope note: these theorems are elementary algebraic identities and monotonicity properties over an arbitrary ordered field and do not resolve the underlying clinical, empirical, or public-health open questions discussed in the cited paper.</p><p>Over an arbitrary ordered field <code>K</code>, 4 main theorems are proved: (1) <code>measurement_error_attenuation_bias_reduction</code> shows that for cohort scale <code>b &gt; 0</code>, raising the rate from <code>l0</code> to <code>l1</code> (<code>l0 &lt; l1</code>) yields an exact gain of <code>b(l1 − l0) &gt; 0</code>; (2) <code>biomarker_calibration_sample_variance_reduction</code> (biomarker calibration sample variance reduction) establishes <code>v / n1 − v / n2 = (v · (n2 − n1)) / (n1 · n2) ∧ v / n2 &lt; v / n1</code>; (3) <code>preregistration_replication_value_threshold</code> characterizes the net-benefit threshold <code>0 &lt; p·V − cR ↔ cR &lt; p·V</code>; (4) <code>nutritional_epidemiology_study_aggregate</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; N i · q0 i) &lt; finSum (fun i =&gt; N i · q1 i)</code>). A concrete exact-rational witness <code>nutritional_methodology_witness</code> over <code>RatQ</code> verifies <code>v = 100, n1 = 25, n2 = 100</code> satisfying <code>v / n1 − v / n2 = 3 ∧ v / n2 &lt; v / n1</code>.</p><p>All proofs are machine-checked in <code>NutritionalMethodologyReportingResolution.lean</code> (1,165 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent 5,000-trial exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20134-nutritional-methodology-reporting-lean4.</p>",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
     {
-      "name": "sntntHb"
+      "name": "Takeyama, Keito"
     }
   ],
   "keywords": [
@@ -15,5 +15,12 @@
     "methodology",
     "biostatistics",
     "hlth-20134"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.3389/fnut.2014.00006",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }
